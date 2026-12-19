@@ -48,6 +48,8 @@ theme = "hugo-devresume-theme"
         [[params.skills.list.items]]
         details = "TypeScript, JavaScript"
         [[params.skills.list.items]]
+        details = "AI-assisted development (Claude, GitHub Copilot, MCP)"
+        [[params.skills.list.items]]
         details = "Kubernetes, Docker, Helm"
         [[params.skills.list.items]]
         details = "Envoy Proxy"
@@ -65,6 +67,8 @@ theme = "hugo-devresume-theme"
         details = "Apache Camel"
         [[params.skills.list.items]]
         details = "JMESPath"
+        [[params.skills.list.items]]
+        details = "Statistical analysis, risk scoring"
         [[params.skills.list.items]]
         details = "Cloud cost optimization"
         [[params.skills.list.items]]
@@ -126,7 +130,7 @@ theme = "hugo-devresume-theme"
 
     [params.summary]
         enable = true
-        text = "A talented architect and software engineer with extensive experience bringing innovation and technical leadership to both enterprise and cloud-based software solutions. Has spent 5+ years migrating and scaling an on-premises enterprise solution into a cloud-native, market leading, API micro-service orchestration platform product supporting over 1200 tenants across AWS, Azure, and GCP. Over 20 years’ experience, with increasing levels of responsibility, including taking requirements to design, iteration identification and planning, mentoring, application tuning, and the full lifecycle of software design."
+        text = "Architect and software engineer with 20+ years of experience bringing innovation and technical leadership to enterprise and cloud-based software. Spent 5+ years migrating and scaling an on-premises enterprise product into a cloud-native, API micro-service orchestration platform supporting over 1,200 tenants across AWS, Azure, and GCP. Now architecting cost-efficient, high-throughput data ingestion infrastructure at Adobe. Experienced across the full software lifecycle, from requirements and design through iteration planning, mentoring, and application tuning."
 
     [params.experience]
         enable = true
@@ -143,7 +147,7 @@ theme = "hugo-devresume-theme"
         [[params.experience.list.items]]
         details = "Architected and rewrote the Envoy control plane used for data collection, introducing a central global control plane, request compression, and a CI/CD pipeline with self-service configuration deployment for Envoy upstreams, saving approximately $1M per year in compute and data transfer costs"
         [[params.experience.list.items]]
-        details = "Designed a statistical bot-detection model, built from aggregated production traffic data, that scores each request's risk from its attributes and identifies 2x to 20x more bots than the prior approach (varying by site and region); mentored a junior engineer through the implementation"
+        details = "Designed a statistical bot-detection model, built from aggregated production traffic data, that scores each request's risk from its attributes and identifies 2x to 20x more bots than the prior approach (varying by site and region); used AI-assisted development (Claude, GitHub Copilot) to accelerate the build and mentored a junior engineer through the implementation"
         [[params.experience.list.items]]
         details = "Created a configuration-driven translation engine in Java using JMESPath to convert between Adobe XDM and Adobe Analytics message formats, reducing the time to deliver new features and mappings from days to hours"
         [[params.experience.list.items]]
