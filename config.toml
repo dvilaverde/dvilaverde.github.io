@@ -1,7 +1,7 @@
 # Page settings
 
 baseURL = "https://www.vilaverde.rocks/"
-languageCode = "en"
+locale = "en"
 title = "David Vilaverde"
 theme = "hugo-devresume-theme"
 
@@ -42,39 +42,41 @@ theme = "hugo-devresume-theme"
         [[params.skills.list]]
         title = "Technical"
         [[params.skills.list.items]]
-        details = "Java/J2EE"
+        details = "Java"
         [[params.skills.list.items]]
-        details = "Docker, Kubernetes, Helm"
-        [[params.skills.list.items]]
-        details = "Service Oriented Architecture"
-        [[params.skills.list.items]]
-        details = "REST APIs (JAX-RS), OpenAPI"
-        [[params.skills.list.items]]
-        details = "XML, XPATH, XQuery"
-        [[params.skills.list.items]]
-        details = "NodeJS"
+        details = "Go"
         [[params.skills.list.items]]
         details = "TypeScript, JavaScript"
         [[params.skills.list.items]]
-        details = "Tomcat, SpringBoot"
+        details = "Kubernetes, Docker, Helm"
         [[params.skills.list.items]]
-        details = "BPEL 2.0 Orchestration"
+        details = "Envoy Proxy"
         [[params.skills.list.items]]
-        details = "Web Services (JAX-WS, JAXB), WSDL"
+        details = "AWS, Azure, GCP"
         [[params.skills.list.items]]
-        details = "JMS, AMQP"
+        details = "gRPC, Protocol Buffers"
+        [[params.skills.list.items]]
+        details = "Kafka"
+        [[params.skills.list.items]]
+        details = "REST APIs, OpenAPI"
+        [[params.skills.list.items]]
+        details = "Microservices, Event-Driven Architecture"
         [[params.skills.list.items]]
         details = "Apache Camel"
         [[params.skills.list.items]]
-        details = "Application Performance Monitoring"
+        details = "JMESPath"
+        [[params.skills.list.items]]
+        details = "Cloud cost optimization"
+        [[params.skills.list.items]]
+        details = "Application Performance Monitoring (Prometheus, Grafana)"
         [[params.skills.list.items]]
         details = "SQL, MySQL"
         [[params.skills.list.items]]
-        details = "Git, Perforce, SVN, CVS"
+        details = "Spring Boot, Node.js"
         [[params.skills.list.items]]
-        details = "Maven, ANT, Jenkins"
+        details = "CI/CD (Jenkins, Git, Maven)"
         [[params.skills.list.items]]
-        details = "Eclipse, IntelliJ"
+        details = "IntelliJ"
 
         # [[params.skills.list]]
         # title = "Professional"
@@ -105,12 +107,15 @@ theme = "hugo-devresume-theme"
         date = "2019"
 
     [params.languages]
-        enable = false
+        enable = true
 
         [[params.languages.list]]
         name = "English"
-        level = "Native"
-        
+
+        [[params.languages.list]]
+        name = "Portuguese"
+        level = "B2"
+
     [params.interests]
         enable = true
 
@@ -129,15 +134,26 @@ theme = "hugo-devresume-theme"
         [[params.experience.list]]
         title = "Software Architect"
         dates = "01/2022 - Present"
+        details = "Architect on the high-volume data ingestion platform, responsible for the design, cost efficiency, and reliability of the services that collect, translate, and forward data at scale."
 
         [params.experience.list.company]
         name = "Adobe"
         website = "https://www.adobe.com"
 
         [[params.experience.list.items]]
-        details = "Refactored and implemented data collection services from a proprietary message format to a protobuf/gRpc based design"
+        details = "Architected and rewrote the Envoy control plane used for data ingestion, introducing a central global control plane, request compression, and a CI/CD pipeline with self-service configuration deployment for Envoy upstreams, saving approximately $1M per year in compute and data transfer costs"
+        [[params.experience.list.items]]
+        details = "Designed a statistical bot-detection model, built from aggregated production traffic data, that scores each request's risk from its attributes and identifies 2x to 20x more bots than the prior approach (varying by site and region); mentored a junior engineer through the implementation"
+        [[params.experience.list.items]]
+        details = "Created a configuration-driven translation engine in Java using JMESPath to convert between Adobe XDM and Adobe Analytics message formats, reducing the time to deliver new features and mappings from days to hours"
+        [[params.experience.list.items]]
+        details = "Refactored data collection services from a proprietary message format to a protobuf/gRPC design"
         [[params.experience.list.items]]
         details = "Implemented a Quality of Service/SLA based fail-over mechanism for a high-volume data forwarding service"
+        [[params.experience.list.items]]
+        details = "Contributed to the rewrite of a legacy C++ application in Go using Kafka and gRPC, including upstream fixes to go-mysql for compression bugs"
+        [[params.experience.list.items]]
+        details = "Migrated services from amd64 to arm64 to reduce compute costs"
 
 
         [[params.experience.list]]
