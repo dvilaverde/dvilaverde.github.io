@@ -130,7 +130,7 @@ theme = "hugo-devresume-theme"
 
     [params.summary]
         enable = true
-        text = "Architect and software engineer with 20+ years of experience bringing innovation and technical leadership to enterprise and cloud-based software. Spent 5+ years migrating and scaling an on-premises enterprise product into a cloud-native, API micro-service orchestration platform supporting over 1,200 tenants across AWS, Azure, and GCP. Now architecting cost-efficient, high-throughput data ingestion infrastructure at Adobe. Experienced across the full software lifecycle, from requirements and design through iteration planning, mentoring, and application tuning."
+        text = "Architect and software engineer with 20+ years of experience bringing innovation and technical leadership to enterprise and cloud-based software. Spent 5+ years migrating and scaling an on-premises enterprise product into a cloud-native, API micro-service orchestration platform supporting over 1,200 tenants across AWS, Azure, and GCP. Now architecting cost-efficient, high-throughput data collection infrastructure at Adobe. Experienced across the full software lifecycle, from requirements and design through iteration planning, mentoring, and application tuning."
 
     [params.experience]
         enable = true
