@@ -134,14 +134,14 @@ theme = "hugo-devresume-theme"
         [[params.experience.list]]
         title = "Software Architect"
         dates = "01/2022 - Present"
-        details = "Architect on the high-volume data ingestion platform, responsible for the design, cost efficiency, and reliability of the services that collect, translate, and forward data at scale."
+        details = "Architect on the high-volume data collection platform, responsible for the design, cost efficiency, and reliability of the services that collect, translate, and forward data at scale."
 
         [params.experience.list.company]
         name = "Adobe"
         website = "https://www.adobe.com"
 
         [[params.experience.list.items]]
-        details = "Architected and rewrote the Envoy control plane used for data ingestion, introducing a central global control plane, request compression, and a CI/CD pipeline with self-service configuration deployment for Envoy upstreams, saving approximately $1M per year in compute and data transfer costs"
+        details = "Architected and rewrote the Envoy control plane used for data collection, introducing a central global control plane, request compression, and a CI/CD pipeline with self-service configuration deployment for Envoy upstreams, saving approximately $1M per year in compute and data transfer costs"
         [[params.experience.list.items]]
         details = "Designed a statistical bot-detection model, built from aggregated production traffic data, that scores each request's risk from its attributes and identifies 2x to 20x more bots than the prior approach (varying by site and region); mentored a junior engineer through the implementation"
         [[params.experience.list.items]]
